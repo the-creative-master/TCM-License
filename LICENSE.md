@@ -124,7 +124,7 @@ reuse the Original Code as permitted below, subject to the following conditions:
      Copyright Holder to endorse or promote a Derived Work without
      prior written permission.
 
-7.2. You shall not claim that a Derived Work is the Original Project
+7.2. You shall not claim that a Derived Work is the Original Project or
      is affiliated with, sponsored by, or endorsed by the
      Copyright Holder.
 
