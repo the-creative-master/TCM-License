@@ -116,7 +116,7 @@ reuse the Original Code as permitted below, subject to the following conditions:
 6.2. All Derived Works must include a clear and conspicuous notice
      stating:
 
-     "Contains code derived from [PROJECT NAME] under the TCL License v1.0."
+     "Contains code derived from [PROJECT NAME] under the TCM License v1.0."
 
 7. NO MISREPRESENTATION
 
@@ -155,4 +155,4 @@ INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
 DAMAGES ARISING FROM THE USE OF THE SOFTWARE, EVEN IF ADVISED
 OF THE POSSIBILITY OF SUCH DAMAGES.
 
-END OF TCL LICENSE v1.0
+END OF TCM LICENSE v1.0
