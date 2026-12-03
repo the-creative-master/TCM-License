@@ -21,11 +21,18 @@ furnished to do so, subject to the following conditions:
      modification, or derivative that incorporates, in whole or in part,
      any portion of the Original Code.
 
-1.4. "Overlay" means any software, modification, plugin, client, launcher,
-     patch, wrapper, extension, user interface, heads-up display, menu,
-     or other component that runs on top of, injects into, patches,
-     hooks, modifies, or presents itself as part of the Original Project
-     at runtime.
+1.4. "Overlay" means a mod, plugin, client, launcher, patch, wrapper,
+     extension, or other component designed to run as part of or modify
+     the Original Project's own presentation, interface, or gameplay,
+     including by changing, rearranging, or replacing its layout or
+     interface, and that incorporates, displays, or relies on the
+     Original Project's text, game content, assets, or other protected
+     material. An Overlay does not include independent, general-purpose
+     software that displays information over the Original Project, such
+     as an FPS counter, performance monitor, screen recorder, voice-chat
+     tool, or accessibility tool, provided it does not modify the
+     Original Project's code, files, interface, or gameplay, or reproduce
+     the Original Project's text, game content, or assets.
 
 2. GRANT OF RIGHTS
 
@@ -83,17 +90,22 @@ furnished to do so, subject to the following conditions:
      (e) Translating code to another programming language without
          substantive functional change.
 
-5. PROHIBITION ON OVERLAYS
+5. PROHIBITION ON PROJECT-MODIFYING OVERLAYS
 
-5.1. You may NOT create, distribute, or use an Overlay for the
-     Original Project.
+5.1. You may not create, distribute, or use an Overlay that changes,
+     rearranges, replaces, or adds to the Original Project's layout,
+     interface, presentation, or gameplay while incorporating,
+     displaying, or relying on the Original Project's text, game content,
+     assets, or other protected material.
 
-5.2. For the avoidance of doubt, this prohibition includes, but is
-     not limited to: mods, plugins, packs, clients, launchers,
-     injectors, patches, wrappers, extensions, user interfaces,
-     heads-up displays, menus, or overlays that run on top of,
-     inject into, patch, hook, modify, or present themselves as
-     part of the Original Project.
+5.2. This prohibition applies whether the Overlay is distributed as a
+     mod, plugin, pack, client, launcher, injector, patch, wrapper,
+     extension, or other component. It does not prohibit independent,
+     general-purpose utilities described in Section 1.4, such as FPS
+     counters, performance monitors, screen recorders, voice-chat tools,
+     or accessibility tools, so long as they do not modify or reproduce
+     the Original Project's code, files, interface, gameplay, text, game
+     content, or assets.
 
 5.3. Original Code may only be taken OUT of the Original Project
      and used in a separate, independent Derived Work. It may not
