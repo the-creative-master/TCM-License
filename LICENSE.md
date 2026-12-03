@@ -3,12 +3,9 @@ Version 1.0
 
 Copyright (c) 2026 [Copyright Holder]
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of the Software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is conditionally granted, free of charge, to any person obtaining a copy
+of the Software and associated documentation files (the "Software"), to use and
+reuse the Original Code as permitted below, subject to the following conditions:
 
 1. DEFINITIONS
 
