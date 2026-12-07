@@ -45,8 +45,8 @@ This is a *perfect middle ground* of licenses, just check the license.
 
 ## *Files*
 
-* *[`TCM-LICENSE-1.1.md`](./TCM-LICENSE-1.1.md)* — Markdown version, with `#` and `*` and stuff
-* *[`TCM-LICENSE-1.1.txt`](./TCM-LICENSE-1.1.txt)* — Plain text version, no Markdown
+* *[`TCM-LICENSE-1.1.md`](./LICENSE.md)* — Markdown version, with `#` and `*` and stuff
+* *[`TCM-LICENSE-1.1.txt`](./LICENSE.txt)* — Plain text version, no Markdown
 
 ---
 
