@@ -10,7 +10,7 @@ The TCM License is the *perfect middle ground* of licenses.
 
 ## *Why?*
 
-Its not like **【entity-MIT¦canonical_name=MIT】** or **GNU** which is like:
+Its not like **MIT** or **GNU** which is like:
 
 > *"Oh, i will allow you to steal my code! Oh everything here is yours, COME ON IN!!! 🥺👉👈"*
 
