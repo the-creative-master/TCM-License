@@ -58,4 +58,4 @@ This is a *perfect middle ground* of licenses, just check the license.
 
 ---
 
-> *(also @UserArham 👀📢 your ElkDives license is just 【entity-MIT¦canonical_name=MIT】 wearing a fake mustache 🥸 with "We softly recommend that you do not steal the assets" 🥺👉👈 written on it in crayon 🖍️ soooob 💀💀💀)*
+> *(also @UserArham 👀📢 your ElkDives license is just **MIT** wearing a fake mustache 🥸 with "We softly recommend that you do not steal the assets" 🥺👉👈 written on it in crayon 🖍️ soooob 💀💀💀)*
