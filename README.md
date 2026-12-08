@@ -58,4 +58,4 @@ This is a *perfect middle ground* of licenses, just check the license.
 
 ---
 
-> *(also @UserArham 👀📢 your ElkDives license is just **MIT** wearing a fake mustache 🥸 with "We softly recommend that you do not steal the assets" 🥺👉👈 written on it in crayon 🖍️ soooob 💀💀💀, and no no offense at all I'm just being honest I am NOT bullying you please do not think I am)*
+> By the way, let me be brutally honest to you, **UserArham**🫡. Even though both of us have one thing in common; both of our licenses don't have any projects by another creator who found and used it😢😭🙂‍↕️.... **Your ElkDives license is just weird!**. Like bro literally wrote **"We Softly Recommend that you do not steal our assets"** 🥺🐈‍⬛ while in Section 1 you were like **"Come on in, our code is free to use!** 🏠😀, both sections contradict each other! Also ElkDives license is literally just **MIT**, like ITS JUST MIT! **(I am not bullying you, i am just being honest)**
